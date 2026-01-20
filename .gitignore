@@ -1,0 +1,32 @@
+# Unity
+Library/
+Temp/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Visual Studio
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.userprefs
+*.user
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build results
+*.exe
+*.dll
+*.pdb
+*.so
+*.dylib
+*.a
